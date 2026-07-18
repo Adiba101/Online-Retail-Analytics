@@ -21,6 +21,11 @@ The application provides:
 
 ---
 
+# Deployed link 
+```bash
+https://online-retail-analytics-bh47xtupuxaergarncobzn.streamlit.app/About_Project
+```
+
 ## 🚀 Features
 
 ### 📊 Dashboard Overview
@@ -163,12 +168,14 @@ The dataset contains transactional data of a UK-based online retail store includ
 
 ---
 
+
+
 # ⚙️ Installation
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/Online-Retail-Analytics.git
+git clone https://github.com/Adiba101/Online-Retail-Analytics.git
 ```
 
 Go to the project directory:
