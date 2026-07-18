@@ -116,6 +116,7 @@ Online-Retail-Analytics/
 | Notebook | Description |
 |-----------|-------------|
 | 01_Data_Loading | Load Dataset |
+| 02_Data_Understanding | Data knowledge |
 | 03_Data_Cleaning | Data Cleaning |
 | 04_Feature_Engineering | Feature Engineering |
 | 05_Outlier_Detection | Outlier Analysis |
