@@ -1,0 +1,584 @@
+/* ===================================================
+   NEURALRETAIL AI - PREMIUM DARK THEME
+=================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    font-family:'Poppins',sans-serif;
+}
+
+html,body{
+    background:#0f172a;
+}
+
+/* APP */
+
+.stApp{
+    background:linear-gradient(135deg,#0b1120,#111827,#1e293b);
+    color:white;
+}
+
+/* Remove Streamlit padding */
+
+.block-container{
+    padding-top:2rem;
+    padding-left:2.5rem;
+    padding-right:2.5rem;
+    padding-bottom:2rem;
+}
+
+/* Header */
+
+header{
+    visibility:hidden;
+}
+
+footer{
+    visibility:hidden;
+}
+
+#MainMenu{
+    visibility:hidden;
+}
+
+/* ===========================
+SIDEBAR
+=========================== */
+
+section[data-testid="stSidebar"]{
+    background:linear-gradient(180deg,#020617,#0f172a,#111827);
+    border-right:1px solid rgba(255,255,255,.08);
+}
+
+section[data-testid="stSidebar"] *{
+    color:white !important;
+}
+
+section[data-testid="stSidebar"] .stRadio label{
+
+    border-radius:12px;
+    padding:10px;
+
+    transition:.3s;
+
+}
+
+section[data-testid="stSidebar"] .stRadio label:hover{
+
+background:#2563eb;
+
+transform:translateX(6px);
+
+}
+
+/* ===========================
+TEXT
+=========================== */
+
+h1{
+    color:white;
+    font-weight:800;
+}
+
+h2{
+    color:white;
+}
+
+h3{
+    color:#dbeafe;
+}
+
+p{
+    color:#cbd5e1;
+}
+
+/* ===========================
+HERO
+=========================== */
+
+.hero{
+
+background:linear-gradient(135deg,#2563eb,#7c3aed);
+
+padding:40px;
+
+border-radius:24px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.35);
+
+margin-bottom:25px;
+
+}
+
+.hero h1{
+
+font-size:52px;
+
+margin-bottom:5px;
+
+}
+
+.hero h3{
+
+font-size:28px;
+
+color:white;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+color:#eef2ff;
+
+}
+
+/* ===========================
+GLASS CARD
+=========================== */
+
+.glass{
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.08);
+
+padding:22px;
+
+border-radius:20px;
+
+box-shadow:0 10px 35px rgba(0,0,0,.30);
+
+margin-bottom:18px;
+
+}
+
+/* ===========================
+SECTION TITLE
+=========================== */
+
+.section-title{
+
+font-size:30px;
+
+font-weight:700;
+
+color:white;
+
+margin-top:20px;
+
+margin-bottom:20px;
+
+}
+
+/* Divider */
+
+hr{
+border:1px solid rgba(255,255,255,.08);
+}
+
+/* ===========================================
+   KPI METRIC CARDS
+=========================================== */
+
+[data-testid="metric-container"]{
+    background:linear-gradient(135deg,#1e293b,#0f172a);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:20px;
+    padding:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+    transition:.35s;
+}
+
+[data-testid="metric-container"]:hover{
+    transform:translateY(-6px);
+    border:1px solid #3b82f6;
+    box-shadow:0 18px 35px rgba(59,130,246,.25);
+}
+
+/* Metric Value */
+
+[data-testid="metric-container"] label{
+    color:#94a3b8 !important;
+    font-weight:600;
+    font-size:15px;
+}
+
+[data-testid="metric-container"] [data-testid="stMetricValue"]{
+    color:#ffffff !important;
+    font-size:34px;
+    font-weight:700;
+}
+
+/* ===========================================
+   CUSTOM KPI CARD
+=========================================== */
+
+.metric-card{
+
+background:linear-gradient(145deg,#1e293b,#111827);
+
+padding:24px;
+
+border-radius:20px;
+
+border:1px solid rgba(255,255,255,.08);
+
+box-shadow:0 15px 30px rgba(0,0,0,.30);
+
+transition:.35s;
+
+}
+
+.metric-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 20px 40px rgba(37,99,235,.35);
+
+}
+
+.metric-title{
+
+font-size:15px;
+
+font-weight:600;
+
+color:#94a3b8;
+
+}
+
+.metric-value{
+
+font-size:36px;
+
+font-weight:800;
+
+margin-top:8px;
+
+color:#60a5fa;
+
+}
+
+.metric-change{
+
+font-size:14px;
+
+margin-top:10px;
+
+color:#22c55e;
+
+}
+
+/* ===========================================
+   CHART CONTAINER
+=========================================== */
+
+.chart-card{
+
+background:#111827;
+
+padding:20px;
+
+border-radius:20px;
+
+border:1px solid rgba(255,255,255,.08);
+
+box-shadow:0 15px 30px rgba(0,0,0,.35);
+
+margin-top:10px;
+
+margin-bottom:20px;
+
+}
+
+/* Plotly */
+
+.js-plotly-plot{
+
+border-radius:18px;
+
+overflow:hidden;
+
+}
+
+/* ===========================================
+   DATAFRAME
+=========================================== */
+
+[data-testid="stDataFrame"]{
+
+background:#111827;
+
+border-radius:18px;
+
+padding:10px;
+
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+/* ===========================================
+   BUTTONS
+=========================================== */
+
+.stButton>button{
+
+width:100%;
+
+background:linear-gradient(135deg,#2563eb,#7c3aed);
+
+color:white;
+
+font-weight:700;
+
+border:none;
+
+padding:14px;
+
+border-radius:12px;
+
+transition:.3s;
+
+}
+
+.stButton>button:hover{
+
+transform:scale(1.03);
+
+box-shadow:0 15px 30px rgba(59,130,246,.35);
+
+}
+
+/* ===========================================
+   DOWNLOAD BUTTON
+=========================================== */
+
+.stDownloadButton>button{
+
+width:100%;
+
+background:linear-gradient(135deg,#10b981,#059669);
+
+color:white;
+
+border:none;
+
+padding:14px;
+
+font-weight:700;
+
+border-radius:12px;
+
+}
+
+/* ===========================================
+   SELECTBOX
+=========================================== */
+
+.stSelectbox{
+
+border-radius:12px;
+
+}
+
+/* ===========================================
+   MULTISELECT
+=========================================== */
+
+.stMultiSelect{
+
+border-radius:12px;
+
+}
+
+/* ===========================================
+   SLIDER
+=========================================== */
+
+.stSlider{
+
+padding-top:10px;
+
+}
+
+/* ===========================================
+   EXPANDER
+=========================================== */
+
+.streamlit-expanderHeader{
+
+font-size:17px;
+
+font-weight:700;
+
+color:white;
+
+}
+/* ===========================================
+   PREMIUM ANIMATIONS
+=========================================== */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes glow{
+    0%{
+        box-shadow:0 0 0 rgba(59,130,246,0);
+    }
+    50%{
+        box-shadow:0 0 25px rgba(59,130,246,.25);
+    }
+    100%{
+        box-shadow:0 0 0 rgba(59,130,246,0);
+    }
+}
+
+.glass,
+.metric-card,
+.chart-card,
+[data-testid="metric-container"]{
+    animation:fadeUp .6s ease-in-out;
+}
+
+/* ===========================================
+   HOVER EFFECTS
+=========================================== */
+
+.glass:hover,
+.chart-card:hover{
+    transform:translateY(-5px);
+    transition:.3s;
+    border:1px solid #3b82f6;
+}
+
+.metric-card:hover{
+    animation:glow 1.5s infinite;
+}
+
+/* ===========================================
+   TABS
+=========================================== */
+
+.stTabs [data-baseweb="tab-list"]{
+    gap:10px;
+}
+
+.stTabs [data-baseweb="tab"]{
+    background:#1e293b;
+    color:white;
+    border-radius:12px;
+    padding:10px 18px;
+}
+
+.stTabs [aria-selected="true"]{
+    background:#2563eb !important;
+}
+
+/* ===========================================
+   ALERTS
+=========================================== */
+
+.stSuccess{
+    border-radius:14px;
+}
+
+.stWarning{
+    border-radius:14px;
+}
+
+.stInfo{
+    border-radius:14px;
+}
+
+.stError{
+    border-radius:14px;
+}
+
+/* ===========================================
+   SCROLLBAR
+=========================================== */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0f172a;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#3b82f6;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#60a5fa;
+}
+
+/* ===========================================
+   IMAGES
+=========================================== */
+
+img{
+    border-radius:16px;
+}
+
+/* ===========================================
+   LINKS
+=========================================== */
+
+a{
+    color:#60a5fa;
+    text-decoration:none;
+}
+
+a:hover{
+    color:#93c5fd;
+}
+
+/* ===========================================
+   RESPONSIVE
+=========================================== */
+
+@media (max-width:768px){
+
+.block-container{
+    padding-left:1rem;
+    padding-right:1rem;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+.hero h3{
+    font-size:20px;
+}
+
+.metric-value{
+    font-size:26px;
+}
+
+}
+
+/* ===========================================
+   FINISH
+=========================================== */
+
+html{
+    scroll-behavior:smooth;
+}
+
